@@ -1,1 +1,1 @@
-# tg_sniper
+# Telegram Sniper
