@@ -42,8 +42,8 @@ class SolanaTracker {
     });
 
     console.log("Connected successfully!");
-    // console.log("Your session string (save this for next time):");
-    // console.log(this.client.session.save());
+    console.log("Your session string (save this for next time):");
+    console.log(this.client.session.save());
 
     await this.setupMessageHandler();
   }
